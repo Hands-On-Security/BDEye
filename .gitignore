@@ -1,0 +1,9 @@
+/target/
+/tmp/
+/output/
+/auxiliary material/
+/testdata/local/
+.DS_Store
+/fuzz/target/
+/fuzz/artifacts/
+/fuzz/corpus/

@@ -1,0 +1,19 @@
+[package]
+name = "bdeye-io"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+bdeye-types.workspace = true
+serde.workspace = true
+libc.workspace = true
+ewf = { version = "=0.4.10", optional = true, default-features = false }
+
+[features]
+ewf = ["dep:ewf"]
+
+[dev-dependencies]
+serde_json.workspace = true

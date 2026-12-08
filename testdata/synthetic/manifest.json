@@ -1,0 +1,13 @@
+{
+  "provenance": "Synthetic generated fixtures; report pp. 3 and 5 vectors; no acquired evidence",
+  "sha256": {
+    "partition.raw": "4729ac5c0a83b113982c539f3e631b92ed04017352826c3302601a3eb454f45c",
+    "disk-gpt512.dd": "6db88e2ea345d91398b961e83f3acb8a1eda601df26bb132a1d6008a2c2fa113",
+    "disk-gpt4096.dd": "8e2bac8cd239fc9cf8991c4d3ea5af140dd9249f3400e9dbab9c5ab68ea92b4d",
+    "tpm-binding.raw": "1e318a3b1ac38da910a2d9afe960a513e40516b283f4e7f63fc1af8af824741d",
+    "tpm-sha1.raw": "5cd7271ac1dc21a2ad9a7d15d0d5009e17e0c43538e34ef3f25a7a4040137356",
+    "tpm-multiple-bindings.raw": "5a20d879a51d99ff7f0372f59ba9f8e1bab33c39c9440d9b5f5d42172ab6b23a",
+    "divergent.raw": "9efddca43a948c34e28c39a4a91b47a8da7b3bef2d7cb957b5126b6075a45071",
+    "malformed-copy.raw": "7c252cf2886159a65f5ccc29d865daa2a7812fb851d516b44df3acaf804fafde"
+  }
+}

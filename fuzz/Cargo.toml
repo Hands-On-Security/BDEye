@@ -1,0 +1,31 @@
+[package]
+name = "bdeye-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+license = "GPL-3.0-only"
+[package.metadata]
+cargo-fuzz = true
+[dependencies]
+libfuzzer-sys = "0.4"
+bdeye-bitlocker = { path = "../crates/bdeye-bitlocker" }
+bdeye-io = { path = "../crates/bdeye-io" }
+bdeye-partition = { path = "../crates/bdeye-partition" }
+bdeye-pe = { path = "../crates/bdeye-pe" }
+[workspace]
+members = ["."]
+[[bin]]
+name = "datums"
+path = "fuzz_targets/datums.rs"
+test = false
+doc = false
+[[bin]]
+name = "headers"
+path = "fuzz_targets/headers.rs"
+test = false
+doc = false
+[[bin]]
+name = "pe"
+path = "fuzz_targets/pe.rs"
+test = false
+doc = false

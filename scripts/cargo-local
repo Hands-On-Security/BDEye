@@ -1,0 +1,11 @@
+#!/bin/sh
+# Copyright (C) 2026 Pascal Gujer, Hands-On Security.
+# SPDX-License-Identifier: GPL-3.0-only
+# Additional author-attribution term: see LICENSE-NOTICE.md.
+# Optional isolated toolchain used on the initial development host.
+set -eu
+cd "$(dirname "$0")/.."
+export CARGO_HOME="$PWD/tmp/cargo"
+export RUSTUP_HOME="$PWD/tmp/rustup"
+export PATH="$CARGO_HOME/bin:$PATH"
+exec cargo "$@"

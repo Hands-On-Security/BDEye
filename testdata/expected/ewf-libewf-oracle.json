@@ -1,0 +1,80 @@
+[
+  {
+    "name": "gpt_130_partitions.E01",
+    "logical_size": 209715200,
+    "ranges": [
+      {
+        "offset": 0,
+        "size": 512,
+        "sha256": "6cb94649f77c18ab3d7460a1ccca32c0f535b1ef14c3f3f243086a6d47f348eb"
+      },
+      {
+        "offset": 123,
+        "size": 4097,
+        "sha256": "b1a5ae349c99a2cebba7beeb9bbd4fe8dfa85e72c573f712e3315a431d3e4170"
+      },
+      {
+        "offset": 104857477,
+        "size": 32768,
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479"
+      },
+      {
+        "offset": 209714688,
+        "size": 512,
+        "sha256": "6d8a1e6e00371e27680c72228a3b7dda64b18b9c994d589e6de04e087d459f8e"
+      }
+    ]
+  },
+  {
+    "name": "multiseg_v1.E01",
+    "logical_size": 10485760,
+    "ranges": [
+      {
+        "offset": 0,
+        "size": 512,
+        "sha256": "5704aeb639e9afc1d1ee5d3e1f1cc8b55a0926c4c59102490563d1d974ca09fe"
+      },
+      {
+        "offset": 123,
+        "size": 4097,
+        "sha256": "e372680296b847bd17aaf744ad9ebf64bc2bde18feb55a28736c1d3a87026af5"
+      },
+      {
+        "offset": 5242757,
+        "size": 32768,
+        "sha256": "35ac1020603567a56824d7b6847a3141ae8cc3ba9b10beaa28b5247bc6791708"
+      },
+      {
+        "offset": 10485248,
+        "size": 512,
+        "sha256": "7e1b794e16cefb30ede5f37b9d42bd5ff6b1d8acc1f677bf87412741fb24eb6d"
+      }
+    ]
+  },
+  {
+    "name": "zeros_128s_compressed.Ex01",
+    "logical_size": 65536,
+    "ranges": [
+      {
+        "offset": 0,
+        "size": 512,
+        "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+      },
+      {
+        "offset": 123,
+        "size": 4097,
+        "sha256": "b587fa297299ce9c602e58292b51379402bf7b1074f6b18679c2fb871c917ca8"
+      },
+      {
+        "offset": 32645,
+        "size": 32768,
+        "sha256": "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479"
+      },
+      {
+        "offset": 65024,
+        "size": 512,
+        "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+      }
+    ]
+  }
+]

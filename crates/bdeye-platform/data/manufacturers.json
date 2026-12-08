@@ -1,0 +1,8 @@
+[
+  {"id":"494e5443","name":"Intel","hypothesis":"Likely Intel PTT / firmware TPM","confidence":"Low","basis":"Manufacturer identity alone is insufficient to establish implementation; confirm platform firmware/device topology."},
+  {"id":"414d4400","name":"AMD","hypothesis":"Likely AMD fTPM","confidence":"Low","basis":"Manufacturer identity is compatible with AMD fTPM, but topology has not been corroborated."},
+  {"id":"51434f4d","name":"Qualcomm","hypothesis":"Possible Qualcomm firmware TPM","confidence":"Low","basis":"Manufacturer identity alone does not prove implementation type."},
+  {"id":"49465800","name":"Infineon","hypothesis":"Possible discrete TPM","confidence":"Low","basis":"Vendor produces discrete TPMs; manufacturer identity does not establish this device's topology."},
+  {"id":"4e544300","name":"Nuvoton","hypothesis":"Possible discrete TPM","confidence":"Low","basis":"Vendor identity requires corroboration from platform/device evidence."},
+  {"id":"53544d20","name":"STMicroelectronics","hypothesis":"Possible discrete TPM","confidence":"Low","basis":"Vendor identity requires corroboration from platform/device evidence."}
+]

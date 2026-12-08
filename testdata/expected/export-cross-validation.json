@@ -1,0 +1,30 @@
+{
+  "dissect_fve": "4.6",
+  "libbde": "20260916",
+  "source": "testdata/synthetic/partition.raw",
+  "source_sha256": "4729ac5c0a83b113982c539f3e631b92ed04017352826c3302601a3eb454f45c",
+  "evidence_unchanged": true,
+  "results": [
+    {
+      "artifact": "metadata-copy-1.raw",
+      "sha256": "dbd90993130a49e2a22af4a4c6283b80ecb8f126e4283bfaa3b7bd0c11001545",
+      "dissect_crc_valid": true,
+      "dissect_protectors": 3,
+      "libbde_encryption_method": 32773
+    },
+    {
+      "artifact": "metadata-copy-2.raw",
+      "sha256": "dbd90993130a49e2a22af4a4c6283b80ecb8f126e4283bfaa3b7bd0c11001545",
+      "dissect_crc_valid": true,
+      "dissect_protectors": 3,
+      "libbde_encryption_method": 32773
+    },
+    {
+      "artifact": "metadata-copy-3.raw",
+      "sha256": "dbd90993130a49e2a22af4a4c6283b80ecb8f126e4283bfaa3b7bd0c11001545",
+      "dissect_crc_valid": true,
+      "dissect_protectors": 3,
+      "libbde_encryption_method": 32773
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Win32_EncryptableVolume.dll",
+    "sha256": "9116b741afaa9061d3c7b2a5f66513f4f570aad00708c99afcc729ed2475fde4",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "embedded_signature_present": false,
+    "signing_generation": "Unknown",
+    "known_certificate_matches": [],
+    "cryptographic_validation": "not_performed",
+    "warnings": [],
+    "signature_count": 0
+  },
+  {
+    "name": "fveapi.dll",
+    "sha256": "3324ed8a6c49aea7dbbe9eebf09e7a5f96d7c6a407d00052accf4024a1c4cca0",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "embedded_signature_present": false,
+    "signing_generation": "Unknown",
+    "known_certificate_matches": [],
+    "cryptographic_validation": "not_performed",
+    "warnings": [],
+    "signature_count": 0
+  },
+  {
+    "name": "fveapibase.dll",
+    "sha256": "be348546302d582d2aada9191e6a671800ee3233a4ac633903ae8289c36808b8",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "embedded_signature_present": false,
+    "signing_generation": "Unknown",
+    "known_certificate_matches": [],
+    "cryptographic_validation": "not_performed",
+    "warnings": [],
+    "signature_count": 0
+  },
+  {
+    "name": "fveskybackup.dll",
+    "sha256": "2718b5ba19b61c5d801eda25d6df242340fff0b0b6b6b2d6c964706ae4013012",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "embedded_signature_present": false,
+    "signing_generation": "Unknown",
+    "known_certificate_matches": [],
+    "cryptographic_validation": "not_performed",
+    "warnings": [],
+    "signature_count": 0
+  },
+  {
+    "name": "fvevol.sys",
+    "sha256": "bfa677bffc77df3ac5ee9233438773abfcaef658e496e0d562a7338129b8b442",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "embedded_signature_present": true,
+    "signing_generation": "Legacy Windows Secure Boot signing CA (2011)",
+    "known_certificate_matches": [
+      {
+        "generation": "Legacy Windows Secure Boot signing CA (2011)",
+        "name": "Microsoft Windows Production PCA 2011",
+        "sha256": "e8e95f0733a55e8bad7be0a1413ee23c51fcea64b3c8fa6a786935fddcc71961",
+        "source": "https://www.microsoft.com/pkiops/certs/MicWinProPCA2011_2011-10-19.crt"
+      }
+    ],
+    "cryptographic_validation": "not_performed",
+    "warnings": [],
+    "signature_count": 1
+  },
+  {
+    "name": "fvewiz.dll",
+    "sha256": "0f0624c46455a83d45116f88511ae160d052fb2250ef572a01bff379d1875ffe",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "embedded_signature_present": false,
+    "signing_generation": "Unknown",
+    "known_certificate_matches": [],
+    "cryptographic_validation": "not_performed",
+    "warnings": [],
+    "signature_count": 0
+  },
+  {
+    "name": "manage-bde.exe",
+    "sha256": "6d2b53c9f3923149c15e17bab84a7c500dc7ca015e0b2d146e526b467ea690a3",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "embedded_signature_present": false,
+    "signing_generation": "Unknown",
+    "known_certificate_matches": [],
+    "cryptographic_validation": "not_performed",
+    "warnings": [],
+    "signature_count": 0
+  }
+]

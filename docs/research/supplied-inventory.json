@@ -1,0 +1,52 @@
+[
+  {
+    "path": "auxiliary material/Win32_EncryptableVolume.dll",
+    "size": 311296,
+    "sha256": "9116b741afaa9061d3c7b2a5f66513f4f570aad00708c99afcc729ed2475fde4"
+  },
+  {
+    "path": "auxiliary material/bitlocker-backup-metadata-report.pdf",
+    "size": 26621,
+    "sha256": "3d6ebc1c7c893ecebbd1aa39a9fffbe02a389b6363393fe9e801fb7c32bc7bbc"
+  },
+  {
+    "path": "auxiliary material/bitlocker-recovery-password-decryptor.py",
+    "size": 5018,
+    "sha256": "eb329f572c7875981d034f9c334ba29fd76ef1f9db4358ae36ea4b45a7562066"
+  },
+  {
+    "path": "auxiliary material/fveapi.dll",
+    "size": 1458176,
+    "sha256": "3324ed8a6c49aea7dbbe9eebf09e7a5f96d7c6a407d00052accf4024a1c4cca0"
+  },
+  {
+    "path": "auxiliary material/fveapibase.dll",
+    "size": 770048,
+    "sha256": "be348546302d582d2aada9191e6a671800ee3233a4ac633903ae8289c36808b8"
+  },
+  {
+    "path": "auxiliary material/fveskybackup.dll",
+    "size": 299008,
+    "sha256": "2718b5ba19b61c5d801eda25d6df242340fff0b0b6b6b2d6c964706ae4013012"
+  },
+  {
+    "path": "auxiliary material/fvevol.sys",
+    "size": 996848,
+    "sha256": "bfa677bffc77df3ac5ee9233438773abfcaef658e496e0d562a7338129b8b442"
+  },
+  {
+    "path": "auxiliary material/fvewiz.dll",
+    "size": 897024,
+    "sha256": "0f0624c46455a83d45116f88511ae160d052fb2250ef572a01bff379d1875ffe"
+  },
+  {
+    "path": "auxiliary material/manage-bde.exe",
+    "size": 278528,
+    "sha256": "6d2b53c9f3923149c15e17bab84a7c500dc7ca015e0b2d146e526b467ea690a3"
+  },
+  {
+    "path": "auxiliary material/win32_encryptablevolume.mof",
+    "size": 21677,
+    "sha256": "2378af637a30c6cc1dd137f36a67a12a784b81df6ba4d6ef6cb7978ede4ee8c4"
+  }
+]

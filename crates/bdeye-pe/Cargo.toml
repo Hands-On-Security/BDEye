@@ -1,0 +1,22 @@
+[package]
+name = "bdeye-pe"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+bdeye-types.workspace = true
+bdeye-io.workspace = true
+serde.workspace = true
+cms.workspace = true
+der.workspace = true
+hex.workspace = true
+serde_json.workspace = true
+authenticode = "=0.6.0"
+rsa = { version = "0.9.10", default-features = false, features = ["std", "u64_digit"] }
+sha1 = { version = "0.10", features = ["oid"] }
+sha2 = { version = "0.10", features = ["oid"] }
+x509-cert = "0.2"
+chrono.workspace = true

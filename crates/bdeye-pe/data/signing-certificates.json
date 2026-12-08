@@ -1,0 +1,4 @@
+[
+ {"sha256":"e8e95f0733a55e8bad7be0a1413ee23c51fcea64b3c8fa6a786935fddcc71961","name":"Microsoft Windows Production PCA 2011","generation":"Legacy Windows Secure Boot signing CA (2011)","source":"https://www.microsoft.com/pkiops/certs/MicWinProPCA2011_2011-10-19.crt"},
+ {"sha256":"076f1fea90ac29155ebf77c17682f75f1fdd1be196da302dc8461e350a9ae330","name":"Windows UEFI CA 2023","generation":"Windows Secure Boot signing CA (2023)","source":"https://go.microsoft.com/fwlink/?linkid=2239776"}
+]

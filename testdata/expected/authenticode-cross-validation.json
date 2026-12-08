@@ -1,0 +1,35 @@
+{
+  "oracles": {
+    "signify": "0.9.2",
+    "cryptography": "50.0.2",
+    "asn1crypto": "1.5.1"
+  },
+  "results": [
+    {
+      "file": "signed-pe.bin",
+      "sha256": "c4d5536d2c73c2188b227896133f359d20882ae3e9555045fdc9760e83e2fd71",
+      "pe_sha256": "d1dd75f2a27df22165d8e92e1943dc0a3d2a071b04a3812dc9d55537929daa77",
+      "independent_pe_digest": "valid (Signify)",
+      "independent_content_digest": "valid (hashlib)",
+      "independent_rsa_signature": "valid (cryptography)",
+      "independent_leaf_certificate_signature": "valid (cryptography)",
+      "bdeye_validation": "verified",
+      "signing_generation": "Unknown",
+      "trust": "not evaluated",
+      "evidence_unchanged": true
+    },
+    {
+      "file": "fvevol.sys",
+      "sha256": "bfa677bffc77df3ac5ee9233438773abfcaef658e496e0d562a7338129b8b442",
+      "pe_sha256": "206bc4940897841983deb926b604b42af852c65e5a5ab3779f5fd29f5f67f250",
+      "independent_pe_digest": "valid (Signify)",
+      "independent_content_digest": "valid (hashlib)",
+      "independent_rsa_signature": "valid (cryptography)",
+      "independent_leaf_certificate_signature": "valid (cryptography)",
+      "bdeye_validation": "verified",
+      "signing_generation": "Legacy Windows Secure Boot signing CA (2011)",
+      "trust": "not evaluated",
+      "evidence_unchanged": true
+    }
+  ]
+}
